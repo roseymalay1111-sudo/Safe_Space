@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeSpace</title>
+    <link rel="icon" type="image/png" href="media/crown.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <section class="page-soft-bg"></section>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="fixed-top" id="header">
+      <nav class="navbar navbar-expand-lg navbar-light px-4" style="background: transparent;">
+
+        <!-- LOGO -->
+        <a class="navbar-brand align-items-center" href="index.html">
+          <img src="media/favicon.png" alt="logo" style="width:12vw;height:auto;">
+          <span class="fs-4 fw-semibold text-dark">SafeSpace</span>
+        </a>
+
+        <!-- HAMBURGER -->
+        <button class="navbar-toggler border-0 navbar-light" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#mobileNav">
+          <span class="fs-2" style="color:#1f2a44;">☰</span>
+        </button>
+
+        <!-- DESKTOP NAV -->
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto gap-2">
+            <li class="nav-item"><a class="nav-link text-dark" href="index.html">Home</a></li>
+            <li class="nav-item">
+                <a class="nav-link active btn btn-sm px-3" style="background:#1f2a44;color:#fff;" href="get_support.html">Get Support</a>
+            </li>
+            <li class="nav-item"><a class="nav-link text-dark" href="safe_space.html">Safe Space</a></li>
+            <li class="nav-item"><a class="nav-link text-dark"  href="learn.html">Learn</a></li>
+            <li class="nav-item"><a class="nav-link text-dark" href="resources.html"> Resources</a></li>
+            <li class="nav-item"><a class="nav-link text-dark" href="reach_out.html">Reach Out</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- mobile slide in menu -->
+    <div class="offcanvas offcanvas-end text-bg-secondary-subtle"  id="mobileNav" style="max-width: 280px;">
+
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">SafeSpace</h5>
+        <button type="button" class="btn-close btn-close-dark" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body" style="scrollbar-width: thin; scrollbar-color: #1f2a44 transparent;">
+        <ul class="navbar-nav gap-2">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li>
+            <a class="nav-link btn" style="background:#1f2a44;color:#fff;" href="get_support.html">Get Support</a>
+          </li>
+          <li><a class="nav-link" href="safe_space.html">Safe Space</a></li>
+          <li><a class="nav-link" href="learn.html">Learn</a></li>
+          <li><a class="nav-link " href="resources.html">Resources</a></li>
+          <li><a class="nav-link" href="reach_out.html">Reach Out</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="py-5 text-white" style="
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1529333166437-7750a6dd5a70');
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      padding: 0 60px;
+    ">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h1 class="display-6 fw-bold mb-2">
+              Support That Meets You Where You Are
+            </h1>
+            <p class="lead">
+              You don’t have to navigate your emotions alone.
+              SafeSpace offers confidential, respectful, and compassionate
+              sexual and emotional support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- ================= SUPPORT CONTENT ================= -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-lg p-4 support-card">
+              <h5 class="fw-semibold mb-3">💙 Emotional Support</h5>
+              <p class="text-muted">
+                Share your feelings in a judgment-free space.
+                Support for intimacy concerns, emotional stress,
+                and personal well-being.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-lg p-4 support-card">
+              <h5 class="fw-semibold mb-3">🌱 Healing Resources</h5>
+              <p class="text-muted">
+                Educational materials, grounding tools, and self-care
+                resources focused on healing, recovery, and sexual health.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-lg p-4 support-card">
+              <h5 class="fw-semibold mb-3">🤝 Peer Support</h5>
+              <p class="text-muted">
+                Connect anonymously with others who understand.
+                Find comfort through shared experience and empathy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr>
+
+    <!-- ===========Privacy and safety -->
+    <section class="py-5 bg-info-subtle">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-3">🔒 Your Privacy Comes First</h2>
+        <p class="text-muted mb-4">
+          We prioritize emotional safety, confidentiality, and respect.
+          You are always in control of what you share.
+        </p>
+
+        <div class="row justify-content-center">
+          <div class="col-md-3">✔ Anonymous support</div>
+          <div class="col-md-3">✔ Trauma-informed approach</div>
+          <div class="col-md-3">✔ Inclusive & respectful</div>
+        </div>
+      </div>
+    </section>
+    <hr>
+
+    <!-- =====How it work -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">How Support Works</h2>
+
+        <div class="row text-center">
+          <div class="col-md-4">
+            <h5 class="fw-semibold">1️⃣ Choose Support</h5>
+            <p class="text-muted">
+              Emotional help, learning resources, or peer connection.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-semibold">2️⃣ Share at Your Pace</h5>
+            <p class="text-muted">
+              No pressure. You decide what and when to share.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-semibold">3️⃣ Feel Supported</h5>
+            <p class="text-muted">
+              Compassionate tools and people are here for you.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-5 text-white text-center" style="background: linear-gradient(135deg, #3b4b6b, #2a3655);">
+      <div class="container">
+        <h2 class="fw-bold mb-3">You Deserve Care & Understanding</h2>
+        <p class="mb-4">
+          Support is available whenever you’re ready.
+        </p>
+        <a href="reach_out.html" class="btn btn-outline-light btn-lg">
+          Reach Out Safely
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+  <footer class="bg-light text-center py-4 mt-5">
+      <div class="socials">
+        <a href="#"><i class="bi bi-whatsapp"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter"></i></a>
+        <a href="#"><i class="bi bi-tiktok"></i></a>
+      </div>
+      <p>
+        © 2026 SafeSpace | All Rights Reserved
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+  </body>
+
+</html>
